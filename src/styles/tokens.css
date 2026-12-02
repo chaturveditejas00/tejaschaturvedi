@@ -1,0 +1,57 @@
+:root {
+  /* Palette primitives (hex / rgba consistently) */
+  --black: #000000;
+  --obsidian-950: #080607;
+  --obsidian-900: #110c0d;
+  --obsidian-850: #181113;
+  --ivory-100: #f7f6f2;
+  --warm-gray-300: #b3acab;
+  --warm-gray-500: #8a8281;
+  --crimson-500: #b04040;
+  --crimson-400: #e06c6c;
+  --crimson-300: #ee9292;
+
+  /* Semantic color tokens */
+  --color-bg-canvas: var(--black);
+  --color-bg-surface: var(--obsidian-950);
+  --color-bg-elevated: var(--obsidian-900);
+  --color-bg-elevated-hover: var(--obsidian-850);
+
+  --color-text-primary: var(--ivory-100);
+  --color-text-secondary: var(--warm-gray-300);
+  --color-text-muted: var(--warm-gray-500);
+  --color-text-accent: var(--crimson-400);
+
+  --color-accent-solid: var(--crimson-500);
+  --color-accent-bright: var(--crimson-300);
+  --color-accent-glow: rgba(176, 64, 64, 0.16);
+  --color-accent-border: rgba(224, 108, 108, 0.34);
+
+  --color-border-subtle: rgba(255, 255, 255, 0.09);
+  --color-border-medium: rgba(255, 255, 255, 0.18);
+  --color-border-strong: rgba(247, 246, 242, 0.85);
+  --color-image-outline: rgba(255, 255, 255, 0.1);
+  --color-focus-ring: var(--crimson-300);
+
+  --gradient-glow: linear-gradient(135deg, #8b2020, #cc5b5b 52%, #ee9292);
+
+  /* Radii (concentric scale) */
+  --radius-pill: 999px;
+  --radius-card: 24px;
+  --radius-card-inner: 14px;
+  --radius-chip: 8px;
+
+  /* Layout & spacing */
+  --nav-height: 72px;
+  --content-max: 1200px;
+  --section-pad: clamp(72px, 11vh, 136px);
+
+  /* Typography */
+  --font-sans: 'Onest', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+}

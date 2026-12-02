@@ -1,47 +1,68 @@
 # Tejas Chaturvedi — Portfolio
 
-Personal portfolio website built with HTML, CSS, and vanilla JavaScript. No frameworks, no build tools.
+Personal portfolio built with **Node.js, React, TypeScript, and Vite**.
 
 ## Features
 
-- **Dark cinematic theme** with faded red accents
-- **Huge type-first headlines** with staggered load animations
-- **Interactive pill thumbnails** embedded inside headline text (canvas-based)
-- **Ambient particle canvas** with cursor repulsion
-- **Cursor glow, magnetic buttons, 3D tilt** (desktop only)
-- **Scroll reveal animations** via IntersectionObserver
-- **Fully responsive**: 360px → 1920px
-- **Accessible**: skip links, focus rings, ARIA, keyboard nav, reduced-motion support
-- **SEO-ready**: JSON-LD, Open Graph, meta tags
+- **Black + faded red aesthetic** with semantic CSS tokens and a CSS-only animated grid backdrop
+- **Interactive Craft Pills** embedded in display typography via HTML5 Canvas (`Web development`, `Interface design`, `Full-stack apps`)
+- **Motion with intent** using `motion` (`prefers-reduced-motion` aware, `0.96` tactile press states, spring tab indicator, icon cross-fade on email copy)
+- **Project cards** with concentric UI wireframe previews, cursor spotlight, and `Problem -> Built -> Tech -> Learned` breakdowns
+- **Accessible by default**: skip link, `:focus-visible` high-contrast rings, keyboard-navigable sections, `inert` mobile drawer focus management, and live-region announcements
 
 ## Folder Structure
 
-```
+```text
 tejaschaturvedi/
-├── index.html                              Main portfolio page
-├── README.md                               This file
-└── assets/
-    ├── images/
-    │   └── portrait.jpg                    Portrait photo
-    └── docs/
-        └── Tejas_Chaturvedi_Resume.pdf     Resume
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── public/
+│   └── assets/
+│       ├── docs/Tejas_Chaturvedi_Resume.pdf
+│       └── images/portrait.jpg
+└── src/
+    ├── main.tsx
+    ├── App.tsx
+    ├── data/portfolio.ts
+    ├── hooks/
+    │   ├── useActiveSection.ts
+    │   └── usePointerFine.ts
+    ├── styles/
+    │   ├── tokens.css
+    │   └── global.css
+    └── components/
+        ├── Navbar.tsx
+        ├── Hero.tsx
+        ├── About.tsx
+        ├── WhatIDo.tsx
+        ├── Projects.tsx
+        ├── Skills.tsx
+        ├── Education.tsx
+        ├── Contact.tsx
+        ├── Footer.tsx
+        └── CursorGlow.tsx
 ```
 
-## Setup
+## Development
 
-Open `index.html` in a browser or serve the folder statically — no build step required.
+```bash
+npm install
+npm run dev
+```
+
+## Build & Typecheck
+
+```bash
+npm run typecheck
+npm run build
+npm run preview
+```
 
 ## Deploy
 
-- **GitHub Pages**: Push to `main`, enable Pages in repo settings
-- **Vercel**: Connect repo, deploy with zero config
-
-## Tech Stack
-
-- HTML5 (semantic)
-- CSS3 (custom properties, Grid, Flexbox, `clamp()`)
-- Vanilla JavaScript (ES6+)
-- Google Fonts: Onest, JetBrains Mono
+Configured for zero-config deployment on **Vercel** (`npm run build`, output `dist/`).
 
 ## License
 
