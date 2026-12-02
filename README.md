@@ -4,7 +4,7 @@ Personal portfolio website built with HTML, CSS, and vanilla JavaScript. No fram
 
 ## Features
 
-- **Dark cinematic theme** with violet/cyan accents
+- **Dark cinematic theme** with faded red accents
 - **Huge type-first headlines** with staggered load animations
 - **Interactive pill thumbnails** embedded inside headline text (canvas-based)
 - **Ambient particle canvas** with cursor repulsion
@@ -14,13 +14,22 @@ Personal portfolio website built with HTML, CSS, and vanilla JavaScript. No fram
 - **Accessible**: skip links, focus rings, ARIA, keyboard nav, reduced-motion support
 - **SEO-ready**: JSON-LD, Open Graph, meta tags
 
+## Folder Structure
+
+```
+tejaschaturvedi/
+├── index.html                              Main portfolio page
+├── README.md                               This file
+└── assets/
+    ├── images/
+    │   └── portrait.jpg                    Portrait photo
+    └── docs/
+        └── Tejas_Chaturvedi_Resume.pdf     Resume
+```
+
 ## Setup
 
-1. Add your portrait photo as `portrait.webp` (or update the `<img>` tag in index.html)
-2. Add your resume as `resume.pdf`
-3. Replace all `[FILL]` placeholders in index.html with real project details
-4. Update social links (GitHub, LinkedIn) with your actual URLs
-5. Open `index.html` in a browser — that's it
+Open `index.html` in a browser or serve the folder statically — no build step required.
 
 ## Deploy
 
